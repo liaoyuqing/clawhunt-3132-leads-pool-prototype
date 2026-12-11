@@ -221,8 +221,21 @@ test.describe.serial("S1-PROTO-014 线索与公海原型", () => {
     const lockButton = lockRow.locator('[data-claim-id="G04"]');
     await expect(lockButton).toBeDisabled();
     await expect(lockRow).toContainText("原负责人 7 天内不可再领取（剩 5 天）");
-    await shot(page, "rule-return-lock-7days.png");
 
+    await open(page, "");
+    await page.getByTestId("lock-detail").click();
+    const lockModal = page.getByTestId("lock-modal");
+    await expect(lockModal).toContainText("退回锁定 · 7 天内不可再领取");
+    await expect(lockModal).toContainText("澄明医疗（虚构）");
+    await expect(lockModal).toContainText("原负责人 林岸");
+    await expect(lockModal).toContainText("7 天内不可再领取");
+    await expect(page.getByTestId("lock-days")).toHaveText("剩 5 天");
+    await expect(lockModal).toContainText("解锁时间 2026-12-16 19:00");
+    await shot(page, "rule-return-lock-7days.png");
+    await page.getByTestId("lock-close").click();
+    await expect(page.getByTestId("lock-modal")).toHaveCount(0);
+
+    await open(page, "?tab=public");
     await page.locator('[data-claim-id="G03"]').click();
     await expect(page.getByTestId("toast")).toContainText("领取成功");
     await expect(page.getByTestId("toast")).toContainText("24 小时内完成首次跟进");

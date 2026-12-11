@@ -47,7 +47,7 @@ npm test
 
 ```text
 Running 5 tests using 1 worker
-5 passed (23.2s)
+5 passed (14.6s)
 ```
 
 | # | 用例 | 覆盖 |
@@ -63,7 +63,7 @@ Running 5 tests using 1 worker
 - 机器可读汇总：`docs/evidence/ac-summary.log`
 - 分项日志：`docs/evidence/ac1-columns-count.log`、`ac2-quota.log`、`ac3-return.log`、`ac4-states.log`、`rule-checks.log`
 - 状态表：`docs/evidence/ac-states.log`
-- 截图清单与字节数：`docs/evidence/screenshots.txt`
+- 截图清单、字节数与 SHA256：`docs/evidence/screenshots.txt`、`docs/evidence/screenshots.sha256`
 - Playwright JSON 报告：`docs/evidence/e2e-report.json`
 
 ## 验收对照
@@ -83,6 +83,7 @@ Running 5 tests using 1 worker
 - **公海**：5 个数据列（名称 / 来源 / 进入公海原因 / 进入公海时间 / 历史跟进人数）+ 操作列；每行「领取」。
 - **规则（虚构数值）**：私海上限 80 条；被退回线索原负责人 7 天内禁领；领取后 24 小时内完成首次跟进；最近跟进 15 天进入回收倒计时。
 - **操作**：退回公海（必须选择原因，可填备注）；批量转移（仅主管可见，多选后出现）。
+- **7 天锁说明**：规则提示条右侧「查看 7 天锁」打开只读弹窗，展示处于锁定期的线索、原负责人、剩余天数与退回/解锁时间。
 - **状态**：正常、私海为空、公海为空、领取冲突（他人先领）、加载中、加载失败、私海已满。
 
 详细交互与状态说明见 [`docs/INTERACTION.md`](docs/INTERACTION.md)。

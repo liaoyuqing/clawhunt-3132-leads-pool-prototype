@@ -539,6 +539,35 @@
     showToast("领取成功：请在 24 小时内完成首次跟进（截止 2026-12-12 20:00）");
   }
 
+  function openLockModal() {
+    var locked = state.publicLeads.filter(function (lead) {
+      return !lead.claimedBy && returnLockDaysLeft(lead) > 0;
+    });
+    var lead = locked.find(function (item) { return item.returnedBy === CURRENT_USER; }) || locked[0] || null;
+    if (!lead) {
+      showToast("当前没有处于退回锁定期的线索");
+      return;
+    }
+    var left = returnLockDaysLeft(lead);
+    var unlockIso = new Date(new Date(lead.returnedAt).getTime() + RETURN_LOCK_DAYS * 86400000).toISOString();
+    el("modal-root").innerHTML = '<div class="modal-mask" id="modal-mask">' +
+      '<div class="modal modal-sm" data-testid="lock-modal" role="dialog" aria-modal="true" aria-labelledby="lock-title">' +
+        '<div class="modal-head"><h3 id="lock-title">退回锁定 · 7 天内不可再领取</h3><button type="button" class="icon-btn" id="lock-x" data-testid="lock-x" aria-label="关闭">×</button></div>' +
+        '<div class="modal-body">' +
+          '<div class="lock-icon" aria-hidden="true">锁</div>' +
+          '<p class="conflict-text">原负责人 <b>' + esc(lead.returnedBy) + '</b> 退回的线索 <b>' + esc(lead.name) + '</b> 处于 7 天锁定期。</p>' +
+          '<p class="modal-lead-line">剩余锁定：<b data-testid="lock-days">剩 ' + left + ' 天</b></p>' +
+          '<p class="modal-hint">规则：被退回线索的原负责人自退回之日起 7 天内不可再领取。退回时间 ' + formatDateTime(lead.returnedAt) + '，解锁时间 ' + formatDateTime(unlockIso) + '。</p>' +
+        "</div>" +
+        '<div class="modal-foot modal-foot-end">' +
+          '<button type="button" class="btn btn-primary" id="lock-close" data-testid="lock-close">知道了</button>' +
+        "</div>" +
+      "</div></div>";
+    bindModalDismiss();
+    el("lock-close").addEventListener("click", closeModal);
+    el("lock-x").addEventListener("click", closeModal);
+  }
+
   function openConflictModal(lead) {
     el("modal-root").innerHTML = '<div class="modal-mask" id="modal-mask">' +
       '<div class="modal modal-sm" data-testid="conflict-modal" role="dialog" aria-modal="true" aria-labelledby="conflict-title">' +
@@ -717,6 +746,7 @@
       renderPrivate();
     });
     el("batch-btn").addEventListener("click", openBatchModal);
+    el("lock-detail").addEventListener("click", openLockModal);
 
     el("demo-toggle").addEventListener("click", function () {
       state.demoOpen = !state.demoOpen;
