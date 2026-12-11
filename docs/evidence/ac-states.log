@@ -1,0 +1,16 @@
+# 字段：AC 编号 | 状态项 | 期望 | 实测
+AC1 | 我的线索数据列数 | 8 | 8
+AC1 | 公海数据列数 | 5 | 5
+AC1 | 样例线索总数 | 30 | 30
+AC2 | 私海计数 | 80 | 80
+AC2 | 公海置灰领取按钮数 | 6 | 6
+AC3 | 未选原因提交按钮 | disabled | disabled
+AC3 | 选择原因后提交按钮 | enabled | enabled
+AC3 | 退回后公海行 | G-P01 主动退回 | G-P01 主动退回
+AC4 | 领取冲突弹窗 | visible | visible
+AC4 | 私海为空画板 | visible | visible
+AC4 | 公海为空画板 | visible | visible
+AC4 | 报错画板 | visible | visible
+RULES | 来源=官网申请筛选结果 | 7 | 7
+RULES | G04 退回锁定 | 剩 5 天 | 剩 5 天
+RULES | 主管批量转移按钮 | visible | visible

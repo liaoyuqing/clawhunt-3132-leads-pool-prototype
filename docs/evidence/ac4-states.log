@@ -1,0 +1,3 @@
+# AC4 证据（机器可读）
+[AC4] PASS conflict=frame private_empty=frame public_empty=frame error=frame loading=frame shots=5
+[AC4] conflict_actor=周野 claimed_tag=visible error_trace=LEAD-LIST-500

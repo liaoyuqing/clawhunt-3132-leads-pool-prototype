@@ -1,0 +1,4 @@
+# AC3 证据（机器可读）
+[AC3] PASS unselected_submit=disabled submit_attempt_blocked=yes selected_submit=enabled returned_public_row=G-P01
+[AC3] frames=docs/screenshots/ac3-return-unselected.png,docs/screenshots/ac3-return-selected.png
+[AC3] after_return private_count=23 public_count=7 reason=主动退回

@@ -1,0 +1,2 @@
+# RULES 证据（机器可读）
+[RULES] PASS lock_7days=disabled first_follow_24h=shown supervisor_batch=visible filter_source_官网申请=7

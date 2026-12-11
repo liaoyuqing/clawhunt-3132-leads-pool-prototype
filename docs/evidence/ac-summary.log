@@ -1,0 +1,10 @@
+[AC1] PASS private_cols=8 public_cols=5 private_rows=24 public_rows=6 total=30 fictional=30
+[AC1] private_columns=名称 / 来源 / 意向空间类型 / 意向面积 / 阶段 / 负责人 / 最近跟进时间 / 距回收剩余天数
+[AC1] public_columns=名称 / 来源 / 进入公海原因 / 进入公海时间 / 历史跟进人数
+[AC2] PASS quota_used=80/80 claim_buttons=6 disabled=6 banner=visible summary=可领取0条
+[AC2] disabled_button_text=领取 title=私海已达80条上限
+[AC3] PASS unselected_submit=disabled submit_attempt_blocked=yes selected_submit=enabled returned_public_row=G-P01
+[AC3] after_return private_count=23 public_count=7 reason=主动退回
+[AC4] PASS conflict=frame private_empty=frame public_empty=frame error=frame loading=frame shots=5
+[AC4] conflict_actor=周野 claimed_tag=visible error_trace=LEAD-LIST-500
+[RULES] PASS lock_7days=disabled first_follow_24h=shown supervisor_batch=visible filter_source_官网申请=7

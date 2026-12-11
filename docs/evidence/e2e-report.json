@@ -1,0 +1,433 @@
+{
+  "config": {
+    "argv": [
+      "node",
+      "\\node_modules\\@playwright\\test\\cli.js",
+      "test"
+    ],
+    "configFile": "\\playwright.config.ts",
+    "rootDir": "/tests/e2e",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "",
+        "name": "",
+        "testDir": "/tests/e2e",
+        "testIgnore": [],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "",
+        "testDir": "\\tests\\e2e",
+        "snapshotDir": "\\tests\\e2e",
+        "testIgnore": [],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 60000,
+        "use": {
+          "baseURL": "http://127.0.0.1:4312",
+          "viewport": {
+            "width": 1440,
+            "height": 1400
+          },
+          "deviceScaleFactor": 1.5,
+          "locale": "zh-CN",
+          "timezoneId": "Asia/Shanghai",
+          "trace": "off",
+          "video": "off"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": ""
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "docs/evidence/e2e-report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.65.2",
+    "workers": 1,
+    "webServer": {
+      "command": "node scripts/serve.mjs",
+      "url": "http://127.0.0.1:4312",
+      "reuseExistingServer": true,
+      "timeout": 30000
+    }
+  },
+  "suites": [
+    {
+      "title": "leads.spec.ts",
+      "file": "leads.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "S1-PROTO-014 线索与公海原型",
+          "file": "leads.spec.ts",
+          "line": 72,
+          "column": 15,
+          "specs": [
+            {
+              "title": "AC1 我的线索 8 列、公海 5 列、样例共 30 条",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "line": 72,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 6187,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[AC1] [AC1] PASS private_cols=8 public_cols=5 private_rows=24 public_rows=6 total=30 fictional=30\n"
+                        },
+                        {
+                          "text": "[AC1] [AC1] private_columns=名称 / 来源 / 意向空间类型 / 意向面积 / 阶段 / 负责人 / 最近跟进时间 / 距回收剩余天数\n"
+                        },
+                        {
+                          "text": "[AC1] [AC1] public_columns=名称 / 来源 / 进入公海原因 / 进入公海时间 / 历史跟进人数\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T13:03:30.922Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "line": 72,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fcfff6a3ac56cb081a53-7cc1184045b27bdce142",
+              "file": "leads.spec.ts",
+              "line": 73,
+              "column": 3
+            },
+            {
+              "title": "AC2 私海 80 条上限，领取按钮置灰并提示",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "line": 72,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2168,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[AC2] [AC2] PASS quota_used=80/80 claim_buttons=6 disabled=6 banner=visible summary=可领取0条\n"
+                        },
+                        {
+                          "text": "[AC2] [AC2] disabled_button_text=领取 title=私海已达80条上限\n"
+                        },
+                        {
+                          "text": "[AC2] [AC2] screenshot=docs/screenshots/ac2-quota-full.png\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T13:03:38.127Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "line": 72,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fcfff6a3ac56cb081a53-81efd896175a35dba77c",
+              "file": "leads.spec.ts",
+              "line": 105,
+              "column": 3
+            },
+            {
+              "title": "AC3 退回公海必须选择原因，未选无法提交",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "line": 72,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2046,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[AC3] [AC3] PASS unselected_submit=disabled submit_attempt_blocked=yes selected_submit=enabled returned_public_row=G-P01\n"
+                        },
+                        {
+                          "text": "[AC3] [AC3] frames=docs/screenshots/ac3-return-unselected.png,docs/screenshots/ac3-return-selected.png\n"
+                        },
+                        {
+                          "text": "[AC3] [AC3] after_return private_count=23 public_count=7 reason=主动退回\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T13:03:40.323Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "line": 72,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fcfff6a3ac56cb081a53-e93a6031999d0dfde961",
+              "file": "leads.spec.ts",
+              "line": 130,
+              "column": 3
+            },
+            {
+              "title": "AC4 领取冲突、私海空、公海空、报错四种状态画板",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "line": 72,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2495,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[AC4] [AC4] PASS conflict=frame private_empty=frame public_empty=frame error=frame loading=frame shots=5\n"
+                        },
+                        {
+                          "text": "[AC4] [AC4] conflict_actor=周野 claimed_tag=visible error_trace=LEAD-LIST-500\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T13:03:42.392Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "line": 72,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fcfff6a3ac56cb081a53-46754e64cab7daf41763",
+              "file": "leads.spec.ts",
+              "line": 171,
+              "column": 3
+            },
+            {
+              "title": "补充规则：7 天禁领、24 小时首跟、主管批量转移、筛选",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [
+                    {
+                      "type": "serial",
+                      "location": {
+                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "line": 72,
+                        "column": 15
+                      }
+                    }
+                  ],
+                  "expectedStatus": "passed",
+                  "projectId": "",
+                  "projectName": "",
+                  "results": [
+                    {
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 3277,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "[RULES] [RULES] PASS lock_7days=disabled first_follow_24h=shown supervisor_batch=visible filter_source_官网申请=7\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-11T13:03:44.914Z",
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "line": 72,
+                            "column": 15
+                          }
+                        }
+                      ],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fcfff6a3ac56cb081a53-b3f45d88000fec632312",
+              "file": "leads.spec.ts",
+              "line": 218,
+              "column": 3
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-11T13:03:28.747Z",
+    "duration": 23218.065000000002,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

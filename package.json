@@ -1,0 +1,15 @@
+{
+  "name": "clawhunt-3132-leads-pool-prototype",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "S1-PROTO-014 会员空间平台·线索与公海可点击原型（纯静态，虚构样例数据）",
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "test": "playwright test",
+    "test:e2e": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  }
+}

@@ -1,0 +1,4 @@
+# AC2 证据（机器可读）
+[AC2] PASS quota_used=80/80 claim_buttons=6 disabled=6 banner=visible summary=可领取0条
+[AC2] disabled_button_text=领取 title=私海已达80条上限
+[AC2] screenshot=docs/screenshots/ac2-quota-full.png
