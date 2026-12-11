@@ -7,7 +7,8 @@
   "scripts": {
     "start": "node scripts/serve.mjs",
     "test": "playwright test",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "evidence:hash": "node scripts/sanitize-e2e-report.mjs && node scripts/hash-screenshots.mjs"
   },
   "devDependencies": {
     "@playwright/test": "1.65.2"

@@ -2,3 +2,5 @@ node_modules/
 test-results/
 playwright-report/
 *.tmp
+session-id.txt
+.cache/

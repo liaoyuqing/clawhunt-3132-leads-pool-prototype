@@ -1,14 +1,14 @@
-# 文件名 | 字节数 | SHA256
-ac1-private-8cols.png | 224256 bytes | d5dceeb369a73123a57267604bdbf202618458296eba240a44b6d74041180e1d
-ac1-public-5cols.png | 156741 bytes | aca1352656ee6ae1c9fcfe25a80e65f4e7bc66e2c80c05f6af313e6c0d88c3e7
-ac2-quota-full.png | 175227 bytes | f771c093753678a5d64366c41e46908c9569776927d4b5e8dbfd53720e783dae
-ac3-return-selected.png | 245711 bytes | bd7d869e7cc29ae79c91192ffafceee5af9eadfe99713eec8f7bde4d716d7167
-ac3-return-unselected.png | 241946 bytes | dc57a0d161f47d8498bdb880ee053ba945a86a548915b2c35757f2d7f06b9311
-ac4-claim-conflict.png | 181264 bytes | bb9a70fa5200d880c335df196e5477afc4428ffbd0463fe972138dcbfbd0f98c
-ac4-error.png | 105169 bytes | 21fa49f06ba3f95400c7e7b4756f4c016d59826826828e32dcdec852d0af1ee5
-ac4-loading.png | 105065 bytes | 30be8c83af7f7865decd79987472945d8a475d9a502db5da61e065d1b35d582f
-ac4-private-empty.png | 113560 bytes | c7d0fb5c04030d26770b6d587f33f8f9d4d646525f16111b31e8080194affd0c
-ac4-public-empty.png | 113275 bytes | 38d89d75f5a6eb187f8a24afeaba015b6be332b502b056d285825f687fb3e5b0
-role-supervisor-batch.png | 230831 bytes | 00fc7d3a1518dbf06a49bccc98ee12b9a15d9a6a0d1144654da88ad1e244a6a3
-rule-claim-success-24h.png | 241823 bytes | 95e9d9b65a2b3d83b809506165b5dd14bc70f461a6ce890be50290b682c1adb5
-rule-return-lock-7days.png | 257859 bytes | 03f7a79fa27fed8d1cda53a15db2ec1534efce8f327ddb2ae79bb4f3faf4738e
+# 文件名 | 字节数
+ac1-private-8cols.png | 226971 bytes
+ac1-public-5cols.png | 159782 bytes
+ac2-quota-full.png | 178477 bytes
+ac3-return-selected.png | 248556 bytes
+ac3-return-unselected.png | 244806 bytes
+ac4-claim-conflict.png | 184089 bytes
+ac4-error.png | 108211 bytes
+ac4-loading.png | 108102 bytes
+ac4-private-empty.png | 116541 bytes
+ac4-public-empty.png | 116234 bytes
+role-supervisor-batch.png | 233601 bytes
+rule-claim-success-24h.png | 240214 bytes
+rule-return-lock-7days.png | 260549 bytes

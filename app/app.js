@@ -107,6 +107,41 @@
     return state.scenario === "quota-full" || privateCount() >= QUOTA;
   }
 
+  function syncScenarioData() {
+    var fillers = state.privateLeads.filter(function (lead) {
+      return lead.id.charAt(0) === "Q";
+    });
+    if (state.scenario === "quota-full") {
+      if (state.privateLeads.length >= QUOTA) return;
+      for (var i = state.privateLeads.length; i < QUOTA; i++) {
+        var j = i - window.PRIVATE_LEADS.length + 1;
+        state.privateLeads.push({
+          id: "Q" + pad(j),
+          name: "配额示例 " + pad(j) + "（虚构）",
+          kind: j % 4 === 0 ? "个人" : "企业",
+          source: SOURCES[j % SOURCES.length],
+          spaceType: SPACE_TYPES[j % SPACE_TYPES.length],
+          area: 20 + ((j * 37) % 420),
+          stage: STAGES[j % STAGES.length],
+          owner: CURRENT_USER,
+          createdAt: "2026-11-" + pad(1 + (j % 26)),
+          lastFollowAt: "2026-12-" + pad(1 + (j % 9)) + "T" + pad(9 + (j % 9)) + ":" + pad((j * 7) % 60) + ":00+08:00",
+          firstFollowDue: null,
+          returnedBy: null,
+          returnedAt: null
+        });
+      }
+    } else if (fillers.length) {
+      state.privateLeads = state.privateLeads.filter(function (lead) {
+        return lead.id.charAt(0) !== "Q";
+      });
+      state.publicLeads = state.publicLeads.filter(function (lead) {
+        return lead.id.indexOf("G-Q") !== 0;
+      });
+      state.selected = {};
+    }
+  }
+
   function hasActiveFilter() {
     var f = state.filters;
     return Boolean(f.source || f.stage || f.spaceType || f.createdFrom || f.createdTo);
@@ -390,6 +425,7 @@
     if (SCENARIOS.indexOf(name) < 0) return;
     state.scenario = name;
     state.selected = {};
+    syncScenarioData();
     renderAll();
   }
 
@@ -777,6 +813,7 @@
 
   function init() {
     readUrlState();
+    syncScenarioData();
     initSelects();
     syncFilterControls();
     bindEvents();

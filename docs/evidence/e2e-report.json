@@ -1,12 +1,13 @@
 {
   "config": {
     "argv": [
-      "node",
-      "\\node_modules\\@playwright\\test\\cli.js",
-      "test"
+      "node.exe",
+      "node_modules/@playwright/test/cli.js",
+      "test",
+      "--workers=1"
     ],
-    "configFile": "\\playwright.config.ts",
-    "rootDir": "/tests/e2e",
+    "configFile": "playwright.config.ts",
+    "rootDir": "tests/e2e",
     "failOnFlakyTests": false,
     "forbidOnly": false,
     "fullyParallel": false,
@@ -22,7 +23,7 @@
     "preserveOutput": "always",
     "projects": [
       {
-        "outputDir": "/test-results",
+        "outputDir": "test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
@@ -30,7 +31,7 @@
         },
         "id": "",
         "name": "",
-        "testDir": "/tests/e2e",
+        "testDir": "tests/e2e",
         "testIgnore": [],
         "testMatch": [
           "**/*.@(spec|test).?(c|m)[jt]s?(x)"
@@ -42,15 +43,15 @@
       {
         "grep": {},
         "grepInvert": null,
-        "outputDir": "\\test-results",
+        "outputDir": "test-results",
         "repeatEach": 1,
         "retries": 0,
         "metadata": {
           "actualWorkers": 1
         },
         "name": "",
-        "testDir": "\\tests\\e2e",
-        "snapshotDir": "\\tests\\e2e",
+        "testDir": "tests/e2e",
+        "snapshotDir": "tests/e2e",
         "testIgnore": [],
         "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
         "timeout": 60000,
@@ -126,7 +127,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "file": "tests/e2e/leads.spec.ts",
                         "line": 72,
                         "column": 15
                       }
@@ -140,7 +141,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1615,
+                      "duration": 1417,
                       "errors": [],
                       "stdout": [
                         {
@@ -155,12 +156,12 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T13:38:18.328Z",
+                      "startTime": "2026-12-11T16:57:07.097Z",
                       "annotations": [
                         {
                           "type": "serial",
                           "location": {
-                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "file": "tests/e2e/leads.spec.ts",
                             "line": 72,
                             "column": 15
                           }
@@ -188,7 +189,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "file": "tests/e2e/leads.spec.ts",
                         "line": 72,
                         "column": 15
                       }
@@ -202,7 +203,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 991,
+                      "duration": 868,
                       "errors": [],
                       "stdout": [
                         {
@@ -212,17 +213,20 @@
                           "text": "[AC2] [AC2] disabled_button_text=领取 title=私海已达80条上限\n"
                         },
                         {
+                          "text": "[AC2] [AC2] private_tab_count=80 private_rows=80 filter_count=共80条\n"
+                        },
+                        {
                           "text": "[AC2] [AC2] screenshot=docs/screenshots/ac2-quota-full.png\n"
                         }
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T13:38:20.664Z",
+                      "startTime": "2026-12-11T16:57:08.983Z",
                       "annotations": [
                         {
                           "type": "serial",
                           "location": {
-                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "file": "tests/e2e/leads.spec.ts",
                             "line": 72,
                             "column": 15
                           }
@@ -250,7 +254,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "file": "tests/e2e/leads.spec.ts",
                         "line": 72,
                         "column": 15
                       }
@@ -264,7 +268,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1489,
+                      "duration": 1296,
                       "errors": [],
                       "stdout": [
                         {
@@ -279,12 +283,12 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T13:38:21.670Z",
+                      "startTime": "2026-12-11T16:57:09.865Z",
                       "annotations": [
                         {
                           "type": "serial",
                           "location": {
-                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "file": "tests/e2e/leads.spec.ts",
                             "line": 72,
                             "column": 15
                           }
@@ -298,7 +302,7 @@
               ],
               "id": "fcfff6a3ac56cb081a53-e93a6031999d0dfde961",
               "file": "leads.spec.ts",
-              "line": 130,
+              "line": 138,
               "column": 3
             },
             {
@@ -312,7 +316,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "file": "tests/e2e/leads.spec.ts",
                         "line": 72,
                         "column": 15
                       }
@@ -326,7 +330,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2384,
+                      "duration": 2292,
                       "errors": [],
                       "stdout": [
                         {
@@ -338,12 +342,12 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T13:38:23.175Z",
+                      "startTime": "2026-12-11T16:57:11.178Z",
                       "annotations": [
                         {
                           "type": "serial",
                           "location": {
-                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "file": "tests/e2e/leads.spec.ts",
                             "line": 72,
                             "column": 15
                           }
@@ -357,7 +361,7 @@
               ],
               "id": "fcfff6a3ac56cb081a53-46754e64cab7daf41763",
               "file": "leads.spec.ts",
-              "line": 171,
+              "line": 179,
               "column": 3
             },
             {
@@ -371,7 +375,7 @@
                     {
                       "type": "serial",
                       "location": {
-                        "file": "\\tests\\e2e\\leads.spec.ts",
+                        "file": "tests/e2e/leads.spec.ts",
                         "line": 72,
                         "column": 15
                       }
@@ -385,7 +389,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2676,
+                      "duration": 2389,
                       "errors": [],
                       "stdout": [
                         {
@@ -394,12 +398,12 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T13:38:25.574Z",
+                      "startTime": "2026-12-11T16:57:13.485Z",
                       "annotations": [
                         {
                           "type": "serial",
                           "location": {
-                            "file": "\\tests\\e2e\\leads.spec.ts",
+                            "file": "tests/e2e/leads.spec.ts",
                             "line": 72,
                             "column": 15
                           }
@@ -413,7 +417,7 @@
               ],
               "id": "fcfff6a3ac56cb081a53-b3f45d88000fec632312",
               "file": "leads.spec.ts",
-              "line": 218,
+              "line": 226,
               "column": 3
             }
           ]
@@ -423,8 +427,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-11T13:38:17.075Z",
-    "duration": 14624.21,
+    "startTime": "2026-12-11T16:57:05.984Z",
+    "duration": 14209.759,
     "expected": 5,
     "skipped": 0,
     "unexpected": 0,

@@ -10,7 +10,7 @@
 ```bash
 # 方式一：本地静态服务（推荐，端口 4312）
 node scripts/serve.mjs
-# 浏览器打开 http://127.0.0.1:4312/
+# 浏览器打开终端打印的本地地址（默认端口 4312 的根路径）
 
 # 方式二：直接双击打开（无需服务）
 app/index.html
@@ -19,10 +19,12 @@ app/index.html
 演示控制面板默认收起，点击右下角「演示控制」可切换状态画板与角色；也可用 URL 参数直接进入指定画板：
 
 ```text
-http://127.0.0.1:4312/?scenario=quota-full&tab=public
-http://127.0.0.1:4312/?scenario=private-empty
-http://127.0.0.1:4312/?scenario=claim-conflict&tab=public&demo=open
+?scenario=quota-full&tab=public
+?scenario=private-empty
+?scenario=claim-conflict&tab=public&demo=open
 ```
+
+将上面的查询串拼在本地服务地址末尾即可直达对应画板。
 
 | 参数 | 取值 | 说明 |
 | --- | --- | --- |
@@ -41,19 +43,19 @@ npx playwright install chromium
 npm test
 ```
 
-`playwright.config.ts` 会自动以 `node scripts/serve.mjs` 启动静态服务（127.0.0.1:4312），串行执行 `tests/e2e/leads.spec.ts`，并重新生成 `docs/screenshots/*.png`、`docs/evidence/*.log` 与 `docs/evidence/e2e-report.json`。
+`playwright.config.ts` 会自动以 `node scripts/serve.mjs` 启动本机静态服务（端口 4312），串行执行 `tests/e2e/leads.spec.ts`，并重新生成 `docs/screenshots/*.png`、`docs/evidence/*.log` 与 `docs/evidence/e2e-report.json`。
 
-### 测试结果（2026-12-11，实测）
+### 测试结果（2026-12-12，实测）
 
 ```text
 Running 5 tests using 1 worker
-5 passed (14.6s)
+5 passed (14.2s)
 ```
 
 | # | 用例 | 覆盖 |
 | --- | --- | --- |
 | 1 | AC1 我的线索 8 列、公海 5 列、样例共 30 条 | 列名逐字比对、行数、虚构名称计数 |
-| 2 | AC2 私海 80 条上限，领取按钮置灰并提示 | 80/80、横幅、6 个领取按钮全部 disabled、title |
+| 2 | AC2 私海 80 条上限，领取按钮置灰并提示 | 80/80、横幅、私海 80 行、6 个领取按钮全部 disabled、title |
 | 3 | AC3 退回公海必须选择原因 | 未选 disabled + 程序化点击被拦截；选因后可提交；退回落公海 |
 | 4 | AC4 四种状态画板 | 领取冲突、私海空、公海空、报错（另含加载中） |
 | 5 | 补充规则 | 7 天禁领、24 小时首跟、主管批量、来源筛选 |
@@ -63,7 +65,7 @@ Running 5 tests using 1 worker
 - 机器可读汇总：`docs/evidence/ac-summary.log`
 - 分项日志：`docs/evidence/ac1-columns-count.log`、`ac2-quota.log`、`ac3-return.log`、`ac4-states.log`、`rule-checks.log`
 - 状态表：`docs/evidence/ac-states.log`
-- 截图清单、字节数与 SHA256：`docs/evidence/screenshots.txt`、`docs/evidence/screenshots.sha256`
+- 截图清单、字节数与 SHA256：`docs/evidence/screenshots.txt`、`docs/evidence/screenshots.sha256`（重跑后执行 `npm run evidence:hash` 刷新）
 - Playwright JSON 报告：`docs/evidence/e2e-report.json`
 
 ## 验收对照
@@ -71,7 +73,7 @@ Running 5 tests using 1 worker
 | AC | 判据 | 机器行（`docs/evidence/ac-summary.log`） | 截图 |
 | --- | --- | --- | --- |
 | 1 | 8 列 + 5 列名称与本单一致；样例 30 条 | `[AC1] PASS private_cols=8 public_cols=5 private_rows=24 public_rows=6 total=30 fictional=30` | `ac1-private-8cols.png`、`ac1-public-5cols.png` |
-| 2 | 私海 80 条时领取置灰并提示 | `[AC2] PASS quota_used=80/80 claim_buttons=6 disabled=6 banner=visible summary=可领取0条` | `ac2-quota-full.png` |
+| 2 | 私海 80 条时领取置灰并提示 | `[AC2] PASS quota_used=80/80 claim_buttons=6 disabled=6 banner=visible summary=可领取0条 private_rows=80` | `ac2-quota-full.png` |
 | 3 | 未选原因不能提交 | `[AC3] PASS unselected_submit=disabled submit_attempt_blocked=yes selected_submit=enabled returned_public_row=G-P01` | `ac3-return-unselected.png`、`ac3-return-selected.png` |
 | 4 | 冲突 / 私海空 / 公海空 / 报错各一帧 | `[AC4] PASS conflict=frame private_empty=frame public_empty=frame error=frame loading=frame shots=5` | `ac4-claim-conflict.png`、`ac4-private-empty.png`、`ac4-public-empty.png`、`ac4-error.png`、`ac4-loading.png` |
 

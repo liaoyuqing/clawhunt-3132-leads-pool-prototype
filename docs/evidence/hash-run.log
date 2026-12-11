@@ -1,0 +1,6 @@
+
+> clawhunt-3132-leads-pool-prototype@1.0.0 evidence:hash
+> node scripts/sanitize-e2e-report.mjs && node scripts/hash-screenshots.mjs
+
+sanitized absolute paths in docs/evidence/e2e-report.json
+hashed 13 screenshots -> docs/evidence/screenshots.sha256

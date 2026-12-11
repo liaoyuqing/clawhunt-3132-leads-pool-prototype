@@ -119,11 +119,19 @@ test.describe.serial("S1-PROTO-014 线索与公海原型", () => {
     expect(disabledText).toBe("领取");
     const file = await shot(page, "ac2-quota-full.png");
 
+    await page.getByTestId("tab-private").click();
+    await expect(page.getByTestId("private-count")).toHaveText("80");
+    const privateRowsFull = await page.locator("#private-tbody tr").count();
+    expect(privateRowsFull).toBe(80);
+    await expect(page.locator("#filter-count")).toHaveText("共 80 条");
+
     log("AC2", "[AC2] PASS quota_used=80/80 claim_buttons=" + buttonCount + " disabled=6 banner=visible summary=可领取0条");
     log("AC2", "[AC2] disabled_button_text=" + disabledText + " title=私海已达80条上限");
+    log("AC2", "[AC2] private_tab_count=80 private_rows=" + privateRowsFull + " filter_count=共80条");
     log("AC2", "[AC2] screenshot=" + file);
-    summary.push("[AC2] PASS quota_used=80/80 claim_buttons=6 disabled=6 banner=visible summary=可领取0条");
-    record("AC2", "私海计数", "80", await page.getByTestId("quota-used").innerText());
+    summary.push("[AC2] PASS quota_used=80/80 claim_buttons=6 disabled=6 banner=visible summary=可领取0条 private_rows=80");
+    record("AC2", "私海计数", "80", await page.getByTestId("private-count").innerText());
+    record("AC2", "私海列表行数", "80", String(privateRowsFull));
     record("AC2", "公海置灰领取按钮数", "6", String(await page.locator("[data-claim-id]:disabled").count()));
   });
 

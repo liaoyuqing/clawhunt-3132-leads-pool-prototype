@@ -30,7 +30,7 @@ function send(res, status, body, type) {
 const server = http.createServer((req, res) => {
   let pathname;
   try {
-    pathname = decodeURIComponent(new URL(req.url, "http://localhost").pathname);
+    pathname = decodeURIComponent(new URL(req.url, "http://prototype.invalid").pathname);
   } catch (error) {
     send(res, 400, "Bad Request");
     return;
