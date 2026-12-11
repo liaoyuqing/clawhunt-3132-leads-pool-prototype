@@ -141,7 +141,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1417,
+                      "duration": 1474,
                       "errors": [],
                       "stdout": [
                         {
@@ -156,7 +156,7 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:57:07.097Z",
+                      "startTime": "2026-12-11T17:21:31.242Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -203,7 +203,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 868,
+                      "duration": 976,
                       "errors": [],
                       "stdout": [
                         {
@@ -217,11 +217,14 @@
                         },
                         {
                           "text": "[AC2] [AC2] screenshot=docs/screenshots/ac2-quota-full.png\n"
+                        },
+                        {
+                          "text": "[AC2] [AC2] after_reset private_rows=24 filter_count=共24条\n"
                         }
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:57:08.983Z",
+                      "startTime": "2026-12-11T17:21:33.545Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -268,7 +271,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 1296,
+                      "duration": 1180,
                       "errors": [],
                       "stdout": [
                         {
@@ -283,7 +286,7 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:57:09.865Z",
+                      "startTime": "2026-12-11T17:21:34.535Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -302,7 +305,7 @@
               ],
               "id": "fcfff6a3ac56cb081a53-e93a6031999d0dfde961",
               "file": "leads.spec.ts",
-              "line": 138,
+              "line": 147,
               "column": 3
             },
             {
@@ -330,7 +333,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2292,
+                      "duration": 2007,
                       "errors": [],
                       "stdout": [
                         {
@@ -342,7 +345,7 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:57:11.178Z",
+                      "startTime": "2026-12-11T17:21:35.731Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -361,7 +364,7 @@
               ],
               "id": "fcfff6a3ac56cb081a53-46754e64cab7daf41763",
               "file": "leads.spec.ts",
-              "line": 179,
+              "line": 188,
               "column": 3
             },
             {
@@ -389,7 +392,7 @@
                       "workerIndex": 0,
                       "parallelIndex": 0,
                       "status": "passed",
-                      "duration": 2389,
+                      "duration": 2120,
                       "errors": [],
                       "stdout": [
                         {
@@ -398,7 +401,7 @@
                       ],
                       "stderr": [],
                       "retry": 0,
-                      "startTime": "2026-12-11T16:57:13.485Z",
+                      "startTime": "2026-12-11T17:21:37.751Z",
                       "annotations": [
                         {
                           "type": "serial",
@@ -417,7 +420,7 @@
               ],
               "id": "fcfff6a3ac56cb081a53-b3f45d88000fec632312",
               "file": "leads.spec.ts",
-              "line": 226,
+              "line": 235,
               "column": 3
             }
           ]
@@ -427,8 +430,8 @@
   ],
   "errors": [],
   "stats": {
-    "startTime": "2026-12-11T16:57:05.984Z",
-    "duration": 14209.759,
+    "startTime": "2026-12-11T17:21:29.877Z",
+    "duration": 14237.293000000001,
     "expected": 5,
     "skipped": 0,
     "unexpected": 0,

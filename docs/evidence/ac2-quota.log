@@ -3,3 +3,4 @@
 [AC2] disabled_button_text=领取 title=私海已达80条上限
 [AC2] private_tab_count=80 private_rows=80 filter_count=共80条
 [AC2] screenshot=docs/screenshots/ac2-quota-full.png
+[AC2] after_reset private_rows=24 filter_count=共24条

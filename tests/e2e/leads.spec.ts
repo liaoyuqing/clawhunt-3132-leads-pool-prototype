@@ -133,6 +133,15 @@ test.describe.serial("S1-PROTO-014 线索与公海原型", () => {
     record("AC2", "私海计数", "80", await page.getByTestId("private-count").innerText());
     record("AC2", "私海列表行数", "80", String(privateRowsFull));
     record("AC2", "公海置灰领取按钮数", "6", String(await page.locator("[data-claim-id]:disabled").count()));
+
+    // 完成 80/80 断言与截图后离开上限场景，验证演示扩展行已清理、基础样例回到 24 条
+    await open(page, "");
+    await expect(page.getByTestId("private-count")).toHaveText("24");
+    const privateRowsReset = await page.locator("#private-tbody tr").count();
+    expect(privateRowsReset).toBe(24);
+    await expect(page.locator("#filter-count")).toHaveText("共 24 条");
+    log("AC2", "[AC2] after_reset private_rows=" + privateRowsReset + " filter_count=共24条");
+    record("AC2", "退出上限场景后私海行数", "24", String(privateRowsReset));
   });
 
   test("AC3 退回公海必须选择原因，未选无法提交", async ({ page }) => {

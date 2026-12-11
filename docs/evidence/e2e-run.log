@@ -1,27 +1,28 @@
-[WebServer] (node:26628) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (node:47628) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 [WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
 
 Running 5 tests using 1 worker
 
-(node:37968) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(node:13236) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
 (Use `node --trace-warnings ...` to show where the warning was created)
 [AC1] [AC1] PASS private_cols=8 public_cols=5 private_rows=24 public_rows=6 total=30 fictional=30
 [AC1] [AC1] private_columns=名称 / 来源 / 意向空间类型 / 意向面积 / 阶段 / 负责人 / 最近跟进时间 / 距回收剩余天数
 [AC1] [AC1] public_columns=名称 / 来源 / 进入公海原因 / 进入公海时间 / 历史跟进人数
-  ok 1 tests\e2e\leads.spec.ts:73:3 › S1-PROTO-014 线索与公海原型 › AC1 我的线索 8 列、公海 5 列、样例共 30 条 (1.4s)
+  ok 1 tests\e2e\leads.spec.ts:73:3 › S1-PROTO-014 线索与公海原型 › AC1 我的线索 8 列、公海 5 列、样例共 30 条 (1.5s)
 [AC2] [AC2] PASS quota_used=80/80 claim_buttons=6 disabled=6 banner=visible summary=可领取0条
 [AC2] [AC2] disabled_button_text=领取 title=私海已达80条上限
 [AC2] [AC2] private_tab_count=80 private_rows=80 filter_count=共80条
 [AC2] [AC2] screenshot=docs/screenshots/ac2-quota-full.png
-  ok 2 tests\e2e\leads.spec.ts:105:3 › S1-PROTO-014 线索与公海原型 › AC2 私海 80 条上限，领取按钮置灰并提示 (868ms)
+[AC2] [AC2] after_reset private_rows=24 filter_count=共24条
+  ok 2 tests\e2e\leads.spec.ts:105:3 › S1-PROTO-014 线索与公海原型 › AC2 私海 80 条上限，领取按钮置灰并提示 (976ms)
 [AC3] [AC3] PASS unselected_submit=disabled submit_attempt_blocked=yes selected_submit=enabled returned_public_row=G-P01
 [AC3] [AC3] frames=docs/screenshots/ac3-return-unselected.png,docs/screenshots/ac3-return-selected.png
 [AC3] [AC3] after_return private_count=23 public_count=7 reason=主动退回
-  ok 3 tests\e2e\leads.spec.ts:138:3 › S1-PROTO-014 线索与公海原型 › AC3 退回公海必须选择原因，未选无法提交 (1.3s)
+  ok 3 tests\e2e\leads.spec.ts:147:3 › S1-PROTO-014 线索与公海原型 › AC3 退回公海必须选择原因，未选无法提交 (1.2s)
 [AC4] [AC4] PASS conflict=frame private_empty=frame public_empty=frame error=frame loading=frame shots=5
 [AC4] [AC4] conflict_actor=周野 claimed_tag=visible error_trace=LEAD-LIST-500
-  ok 4 tests\e2e\leads.spec.ts:179:3 › S1-PROTO-014 线索与公海原型 › AC4 领取冲突、私海空、公海空、报错四种状态画板 (2.3s)
+  ok 4 tests\e2e\leads.spec.ts:188:3 › S1-PROTO-014 线索与公海原型 › AC4 领取冲突、私海空、公海空、报错四种状态画板 (2.0s)
 [RULES] [RULES] PASS lock_7days=disabled first_follow_24h=shown supervisor_batch=visible filter_source_官网申请=7
-  ok 5 tests\e2e\leads.spec.ts:226:3 › S1-PROTO-014 线索与公海原型 › 补充规则：7 天禁领、24 小时首跟、主管批量转移、筛选 (2.4s)
+  ok 5 tests\e2e\leads.spec.ts:235:3 › S1-PROTO-014 线索与公海原型 › 补充规则：7 天禁领、24 小时首跟、主管批量转移、筛选 (2.1s)
 
   5 passed (14.2s)
