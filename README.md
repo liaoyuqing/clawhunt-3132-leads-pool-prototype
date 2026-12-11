@@ -91,6 +91,7 @@ Running 5 tests using 1 worker
 
 ```text
 app/                    原型静态站点（index.html / styles.css / app.js / data.js）
+REQUIREMENT.md          平台需求原文、验收标准与 mock 对接点摘录
 scripts/serve.mjs       零依赖静态服务（端口 4312）
 tests/e2e/leads.spec.ts Playwright 验收用例
 playwright.config.ts    截图尺寸 1440×1400 @1.5x，locale zh-CN
